@@ -1537,7 +1537,7 @@
           };
         });
 
-        const DURATION = 3150; /* 3x slower than previous 1050ms */
+        const DURATION = 2000; /* 3x slower than previous 1050ms */
         const t0 = performance.now();
 
         function easeOutCubic(t) {
@@ -1679,7 +1679,7 @@
         /* Step 2: Part the cream vellum gates as vines finish unwinding */
         setTimeout(() => {
           envelopeOverlay.classList.add("gates-open");
-        }, 2850);
+        }, 1750);
 
         /* Step 3: Fade Welcome Page smoothly into view */
         setTimeout(() => {
@@ -1689,7 +1689,7 @@
           if (welcomeSec) welcomeSec.classList.add("welcome-revealed");
           if (welcomeCard) welcomeCard.classList.add("visible");
           window.scrollTo({ top: 0, behavior: "smooth" });
-        }, 3950);
+        }, 2150);
       }
 
       const sealBtn = document.getElementById("seal-btn");
